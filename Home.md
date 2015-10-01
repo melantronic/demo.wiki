@@ -30,6 +30,13 @@ NB:It will prompt to confirm user/password
 ## Health Check
 `docker ps `should list all 3 containers started (postgres,solr,ckan). 
 
+e.g. 
+CONTAINER ID        IMAGE                    COMMAND                 CREATED             STATUS              PORTS                NAMES
+e3c770115418        ckan/ckan                "/sbin/my_init"         25 minutes ago      Up 25 minutes       0.0.0.0:80->80/tcp   furious_cori
+fc5753c99f02        milafrerichs/ckan_solr   "java -jar start.jar"   28 minutes ago      Up 28 minutes       8983/tcp             solr
+ef713c320712        ckan/postgresql          "/usr/local/bin/run"    26 hours ago        Up About an hour    5432/tcp             db
+
+
 `docker logs -f <container id>` for each one to be sure it's clean
 
 ## Running
