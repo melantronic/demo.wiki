@@ -18,6 +18,7 @@ https://github.com/ckan/ckan/issues/2255
 ## Add an Admin (You'll need this to add datasets)
 
 Add an administrator account to your CKAN:
+
 `docker run -i -t --link db:db --link solr:solr \`
     `ckan/ckan \`
     `/sbin/my_init -- \`
