@@ -17,5 +17,6 @@ In the simplest case, installing CKAN should be a matter of running three comman
 
 `docker run -d --name solr -v `pwd`/schema.xml:/opt/solr/example/solr/ckan/conf/schema.xml ckan/solr`
 
+
 as described here
 https://github.com/ckan/ckan/issues/2255
