@@ -27,7 +27,7 @@ NB:It will prompt to confirm user/password
     `/bin/bash -c \`
     `'$CKAN_HOME/bin/paster --plugin=ckan sysadmin -c $CKAN_CONFIG/ckan.ini add administrator'`
 
-docker ps should thrown all 3 containers started (postgres,solr,ckan). 
-docker logs -f <container id> for each one to be sure it's clean
+`docker ps `should list all 3 containers started (postgres,solr,ckan). 
+`docker logs -f <container id>` for each one to be sure it's clean
 
 :8ball: Should be good
