@@ -19,8 +19,15 @@ https://github.com/ckan/ckan/issues/2255
 
 Add an administrator account to your CKAN:
 
+NB:It will prompt to confirm user/password
+
 `docker run -i -t --link db:db --link solr:solr \`
     `ckan/ckan \`
     `/sbin/my_init -- \`
     `/bin/bash -c \`
     `'$CKAN_HOME/bin/paster --plugin=ckan sysadmin -c $CKAN_CONFIG/ckan.ini add administrator'`
+
+docker ps should thrown all 3 containers started (postgres,solr,ckan). 
+docker logs -f <container id> for each one to be sure it's clean
+
+:8ball: Should be good
