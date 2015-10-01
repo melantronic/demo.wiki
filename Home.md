@@ -2,7 +2,7 @@
 
 
 ## Installing CKAN
-In the simplest case, installing CKAN should be a matter of running three commands: to run PostgreSQL, Solr, and CKAN:
+In the simplest case, installing CKAN should be a matter of running three commands: to run PostgreSQL, Solr, and CKAN (This first time you run these get downloaded/pulled):
 
 `$ docker run -d --name db ckan/postgresql`
 
