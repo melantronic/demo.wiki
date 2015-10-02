@@ -13,6 +13,7 @@ as described here
 https://github.com/ckan/ckan/issues/2255
 
 So instead run 
+
 `$ docker run -d --name solr milafrerichs/ckan_solr` (This is broken :-1:  
 
 `$ docker run -d -p 80:80 --link db:db --link solr:solr ckan/ckan`
