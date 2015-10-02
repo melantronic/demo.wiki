@@ -23,7 +23,7 @@ So instead run
 
 Add an administrator account to your CKAN:
 
-NB:It will prompt to confirm user/password
+NB:It will prompt to confirm user/password (open this command in edit mode and copy also see http://www.prado.it/2014/08/23/how-to-install-ckan-on-centos-7-using-docker-images/)
 
 `docker run -i -t --link db:db --link solr:solr \`
     `ckan/ckan \`
